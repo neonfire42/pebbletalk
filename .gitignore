@@ -1,0 +1,13 @@
+build/
+node_modules/
+__pycache__/
+*.pyc
+
+# host harness outputs
+host/harness
+host/wav/
+host/*.png
+
+# duplicate of screenshot_emery.png used for store upload
+emery_screenshot.png
+.lock-waf*
